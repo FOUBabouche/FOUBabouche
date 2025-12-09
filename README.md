@@ -14,6 +14,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-![FOUBabouche's Stats](https://github-readme-stats.vercel.app/api?username=FOUBabouche&theme=monokai&show_icons=true&hide_border=false&count_private=false)
-![FOUBabouche's Streak](https://github-readme-streak-stats.herokuapp.com/?user=FOUBabouche&theme=monokai&hide_border=false)
-![FOUBabouche's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FOUBabouche&theme=monokai&show_icons=true&hide_border=false&layout=compact)
+
